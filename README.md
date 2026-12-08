@@ -91,3 +91,7 @@ This project analyzes Amazon product sales data using Power BI to uncover pricin
 - What pricing ranges perform the best?
 - How do Offers competetion affect pricing?
 
+---
+## Author
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
