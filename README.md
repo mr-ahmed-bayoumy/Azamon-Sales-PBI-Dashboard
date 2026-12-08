@@ -1,4 +1,4 @@
-# Amazon Smartphone Marketplace Analysis (Power BI)
+# Amazon Smartphone Marketplace Analysis
 
 [![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![Power BI](https://img.shields.io/badge/Dashboard-Power%20BI-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
