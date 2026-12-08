@@ -94,4 +94,4 @@ This project analyzes Amazon product sales data using Power BI to uncover pricin
 ---
 ## Author
 * **Ahmed Bayoumy** — Data Analyst | Power BI Developer
-* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
+* [LinkedIn Profile](https://www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](https://github.com/mr-ahmed-bayoumy)
